@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 
-I’m a **smart contract engineer, protocol researcher, and full-stack Web3 builder** with **6+ years** of experience shipping production systems across:
+I’m a **smart contract engineer, protocol researcher, and full-stack Web3 builder** with **7+ years** of experience shipping production systems across:
 
 - **DeFi protocols** and on-chain marketplaces  
 - **Modular rollups** (Celestia / Rollkit / Ethermint)  
